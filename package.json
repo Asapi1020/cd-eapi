@@ -15,7 +15,7 @@
     "@biomejs/biome": "^1.9.3",
     "@types/gamedig": "^5.0.3",
     "@types/node": "^22.7.5",
-    "@vercel/node": "^3.2.23",
+    "@vercel/node": "^44.0.0",
     "dotenv-cli": "^7.4.2",
     "ts-node": "^10.9.2",
     "typescript": "^5.6.3"
