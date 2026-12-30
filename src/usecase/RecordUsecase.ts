@@ -142,8 +142,12 @@ export class RecordUsecase {
 		return steamUsers;
 	}
 
-	public async getUsers(offset: number, limit: number): Promise<[{ steamID: string; count: number }[], number]> {
-		return await this.db.getUsersAndCount(offset, limit);
+	public async getUsers(
+		offset: number,
+		limit: number,
+		year?: number,
+	): Promise<[{ steamID: string; count: number }[], number]> {
+		return await this.db.getUsersAndCount(offset, limit, year);
 	}
 
 	private async fetchServerName(serverIP: string): Promise<string | null> {

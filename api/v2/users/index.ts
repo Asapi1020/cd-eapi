@@ -16,8 +16,10 @@ async function getUsers(req: VercelRequest, res: VercelResponse): Promise<Vercel
 
 		const offset = toNumber(req.query.offset) ?? 0;
 		const limit = toNumber(req.query.limit) ?? 30;
+		const yearParam = req.query.year;
+		const year = typeof yearParam === "string" && /^\d{4}$/.test(yearParam) ? Number(yearParam) : undefined;
 
-		const data = await context.usecases.recordUsecase.getUsers(offset, limit);
+		const data = await context.usecases.recordUsecase.getUsers(offset, limit, year);
 
 		return res.status(200).json({ data });
 	} catch (error) {
