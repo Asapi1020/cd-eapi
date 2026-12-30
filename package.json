@@ -24,7 +24,7 @@
     "@asp1020/discord-webhook-client": "^1.0.0",
     "@asp1020/type-utils": "^1.0.4",
     "@paralleldrive/cuid2": "^2.2.2",
-    "gamedig": "^5.1.4",
+    "gamedig": "^5.3.3",
     "mongodb": "^7.9.0",
     "steam-server-query": "^1.1.3"
   },
